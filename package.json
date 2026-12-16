@@ -8,6 +8,6 @@
     "test": "node --test tests"
   },
   "dependencies": {
-    "ws": "^8.18.0"
+    "ws": "^8.23.0"
   }
 }
